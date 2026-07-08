@@ -1,0 +1,9 @@
+# Password & Secrets Vault
+# This project requires the `cryptography` library for authenticated
+# encryption (Fernet/AES) and key derivation (PBKDF2-HMAC-SHA256).
+# Do NOT try to replace this with a hand-rolled cipher - use audited,
+# vetted crypto libraries for anything security-related.
+cryptography>=41.0.0
+
+# Dev/testing dependency (optional, for coverage reporting)
+coverage==7.6.4

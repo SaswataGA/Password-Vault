@@ -1,0 +1,5 @@
+{
+    "database_path": "data/vault.db",
+    "log_file": "logs/app.log",
+    "min_master_password_score": 2
+}

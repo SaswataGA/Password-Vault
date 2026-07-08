@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# ============================================================
+# CRITICAL: your actual vault database and any backups.
+# Even though the contents are encrypted, NEVER commit this to
+# a public (or even private) repository. Keep it local only.
+# ============================================================
+data/*.db
+*backup*.db
+logs/*.log
+
+# Coverage / test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
